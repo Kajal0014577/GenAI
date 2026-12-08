@@ -1,0 +1,119 @@
+/*main{
+    min-height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    .input-group{
+        display: flex;
+        flex-direction: column;
+        gap: 0.75rem;
+        margin-bottom: 1rem;
+
+        input{
+            padding-radius: 0.75rem;
+            border-radius: 0.75rem;
+            border: none;
+            outline: none;
+            padding-inline: 1rem;
+        }
+    }
+}*/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+main {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #0f172a; // Deep Navy Background
+  color: #f8fafc;
+
+  .form-container {
+    width: 100%;
+    max-width: 400px;
+    padding: 2.5rem;
+    border-radius: 1rem;
+    background-color: #1e293b; // Card Background
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+    border: 1px solid #334155;
+
+    h1 {
+      margin-bottom: 1.75rem;
+      text-align: center;
+      font-size: 1.8rem;
+      font-weight: 600;
+    }
+
+    .input-group {
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+      margin-bottom: 1.25rem;
+
+      label {
+        font-size: 0.9rem;
+        color: #cbd5e1;
+      }
+
+      input {
+        padding: 0.75rem 1rem;
+        border-radius: 0.6rem;
+        border: 1px solid #475569;
+        background-color: #334155;
+        color: #ffffff;
+        font-size: 1rem;
+        outline: none;
+
+        &:focus {
+          border-color: #6366f1;
+        }
+      }
+    }
+
+    .button.primary-button {
+      width: 100%;
+      margin-top: 0.5rem;
+      padding: 0.8rem;
+      border-radius: 0.6rem;
+      border: none;
+      background-color: #6366f1; // Indigo Button
+      color: #ffffff;
+      font-size: 1rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color 0.2s ease;
+
+      &:hover {
+        background-color: #4f46e5;
+      }
+      a{
+        color:#e1034d;
+        text-decoration:none;
+      }
+      .login-link{
+        margin-top:20px;
+        text-align:center
+      }
+      .footer{
+        margin-top:25px;
+        display:flex;
+        justify-content:center;
+        gap:8px;
+        font-size:14px;
+      }
+      .login-link a{
+        color:#3b82f6;
+        text-decoration:none;
+        font-weight:bold;
+      }
+    }
+  }
+}
